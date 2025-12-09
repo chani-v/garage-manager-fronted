@@ -1,13 +1,10 @@
 import { Component } from '@angular/core';
-import { RouterOutlet } from '@angular/router';
+import { GaragesComponent } from './pages/garages/garages.component';
 
 @Component({
   selector: 'app-root',
   standalone: true,
-  imports: [RouterOutlet],
-  templateUrl: './app.component.html',
-  styleUrl: './app.component.scss'
+  imports: [GaragesComponent],
+  template: `<app-garages></app-garages>`,
 })
-export class AppComponent {
-  title = 'garage-manager';
-}
+export class AppComponent {}
