@@ -1,0 +1,21 @@
+.container {
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.select-field {
+  width: 320px;
+}
+
+.loading-row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.data-table {
+  max-width: 800px;
+  transition: opacity 0.2s ease-in-out;
+}
