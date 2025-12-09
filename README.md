@@ -1,27 +1,68 @@
-# GarageManager
+GarageManager – Client Application
 
-This project was generated with [Angular CLI](https://github.com/angular/angular-cli) version 17.3.17.
+This Angular project serves as the frontend for the Garage Manager system.
+It communicates with the .NET backend to display garages retrieved from the government API and garages stored in the database, and allows the user to add new garages.
 
-## Development server
+Development Server
 
-Run `ng serve` for a dev server. Navigate to `http://localhost:4200/`. The application will automatically reload if you change any of the source files.
+Run:
 
-## Code scaffolding
+ng serve
 
-Run `ng generate component component-name` to generate a new component. You can also use `ng generate directive|pipe|service|class|guard|interface|enum|module`.
 
-## Build
+Then navigate to:
 
-Run `ng build` to build the project. The build artifacts will be stored in the `dist/` directory.
+http://localhost:4200/
 
-## Running unit tests
 
-Run `ng test` to execute the unit tests via [Karma](https://karma-runner.github.io).
+The application will automatically reload when source files are modified.
 
-## Running end-to-end tests
+Features
 
-Run `ng e2e` to execute the end-to-end tests via a platform of your choice. To use this command, you need to first add a package that implements end-to-end testing capabilities.
+Displays garages retrieved from the government API
 
-## Further help
+Shows garages saved in the local database
 
-To get more help on the Angular CLI use `ng help` or go check out the [Angular CLI Overview and Command Reference](https://angular.io/cli) page.
+Multi-select dropdown for choosing garages
+
+Button to add selected garages
+
+Validation that prevents duplicate entries
+
+Loading indicators for asynchronous actions
+
+Project Structure
+
+app/pages/garages – main page displaying the tables and select box
+
+app/services/garages.service.ts – handles API communication
+
+app/module/garage.model.ts – data model interface
+
+Build
+
+Run:
+
+ng build
+
+
+The build output will be stored in the dist/ directory.
+
+Running Unit Tests
+
+Run:
+
+ng test
+
+
+This executes unit tests via Karma.
+
+Further Help
+
+For Angular CLI documentation, run:
+
+ng help
+
+
+or visit the Angular CLI reference page:
+https://angular.io/cli
